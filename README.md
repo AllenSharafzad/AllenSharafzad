@@ -1,7 +1,7 @@
 # Hi, I'm Alireza Sharafzad 👋
 
 **Mechanical & Piping Engineer → AI & Data Science**
-MSc Data Science & AI (Distinction), Bournemouth University · 13+ years in oil & gas — offshore platforms, pipelines, QC
+MSc Data Science & AI (Distinction), Bournemouth University. 13+ years in oil and gas, on offshore platforms, pipelines and QC.
 
 I build AI that serves engineering: source-aware RAG chatbots, LLM agents and n8n automations — grounded in the domain, from MTOs and weld inspection to document retrieval.
 
